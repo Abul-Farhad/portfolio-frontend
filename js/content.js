@@ -2,6 +2,7 @@
 // If the API can't be reached, the static content in index.html stays.
 (function () {
   const API = window.PORTFOLIO_API;
+  if (!API) return; // static mode: index.html already has the content
 
   const esc = (v) =>
     String(v ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
