@@ -167,8 +167,4 @@
   document.body.offsetWidth; // commit the start state before animating
   document.body.classList.remove('no-anim');
   render();
-
-  // content.js waits for this before touching the page, so the entrance
-  // never competes with panels being rebuilt or images being decoded.
-  window.orbitEntranceDone = new Promise((resolve) => setTimeout(resolve, 1200));
 })();
