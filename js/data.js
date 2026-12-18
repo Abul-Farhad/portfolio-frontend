@@ -107,10 +107,10 @@ window.PORTFOLIO_DATA = {
   contact: {
     title: "Let's build something",
     highlight: 'remarkable.', // accent colour
+    subtitle: 'Open to AI engineering opportunities, technical collaborations, and interesting problems.',
     email: 'abulfarhad.ibnalam@gmail.com',
     links: [
       { label: 'linkedin', url: 'https://www.linkedin.com/in/abulfarhad/' },
-      { label: 'icpc', url: 'https://icpc.global/ICPCID/YCZVIVI4IYK9' },
     ],
   },
 };
